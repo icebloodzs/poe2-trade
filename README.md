@@ -5,6 +5,7 @@
 安装和反馈请到 GreasyFork：https://greasyfork.org/zh-CN/scripts/613388
 
 - `poe2-trade.user.js`：脚本成品
+- [CHANGELOG.md](CHANGELOG.md)：更新记录
 - `greasyfork.html`：GreasyFork 页面说明
 
 作者：张s小凡，MIT 许可。游戏文字的版权归 Grinding Gear Games 及各地运营商。
